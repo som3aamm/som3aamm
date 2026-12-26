@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://som3aamm.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="#engineering-projects">Platforms</a> &nbsp; · &nbsp;
   <a href="#live-demos">Live demos</a> &nbsp; · &nbsp;
   <a href="#landing-pages">Landing pages</a> &nbsp; · &nbsp;
   <a href="https://github.com/som3aamm?tab=repositories">Repositories</a>
@@ -11,12 +12,132 @@ I build software for the work that happens between messages, spreadsheets and da
 
 ## Live demos
 
-| Project | Try it |
-| --- | --- |
-| [NEXORA](https://som3aamm.github.io/nexora-ai-demo/) · [Source](https://github.com/som3aamm/nexora-ai-demo) | Draft a social post, switch to the client view and review it for approval. |
-| [رِواق](https://som3aamm.github.io/riwaq-ai-demo/) · [Source](https://github.com/som3aamm/riwaq-ai-demo) | Explore property listings and try the simulated handoff from an assistant to an agent. |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://som3aamm.github.io/nexora-ai-demo/"><img src="showcase/nexora.jpg" width="420" alt="NEXORA preview"></a>
+<h3><a href="https://som3aamm.github.io/nexora-ai-demo/">NEXORA</a> · <a href="https://github.com/som3aamm/nexora-ai-demo">Source</a></h3>
+<p>Draft a social post, switch to the client view and review it for approval.</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://som3aamm.github.io/riwaq-ai-demo/"><img src="showcase/riwaq.jpg" width="420" alt="رِواق preview"></a>
+<h3><a href="https://som3aamm.github.io/riwaq-ai-demo/">رِواق</a> · <a href="https://github.com/som3aamm/riwaq-ai-demo">Source</a></h3>
+<p>Explore property listings and try the simulated handoff from an assistant to an agent.</p>
+</td>
+</tr>
+</table>
 
 Both demos use sample data and Arabic interfaces.
+
+## Engineering projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/som3aamm/tarbiyahub-showcase"><img src="showcase/tarbiyah.webp" width="420" alt="Tarbiyah Hub preview"></a>
+<h3><a href="https://github.com/som3aamm/tarbiyahub-showcase">Tarbiyah Hub</a></h3>
+<p>Tarbiyah Hub connects classroom management, learning activities and subscriptions with role-based permissions.</p>
+<p><sub>Next.js · NestJS · PostgreSQL · Prisma · Redis · Docker</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/som3aamm/ryas-platform"><img src="showcase/ryas.webp" width="420" alt="RYAS.AI preview"></a>
+<h3><a href="https://github.com/som3aamm/ryas-platform">RYAS.AI</a></h3>
+<p>RYAS.AI lets service businesses manage staff availability, bookings and WhatsApp conversations in separate workspaces.</p>
+<p><sub>React · TypeScript · WhatsApp Gateway · APIs · Google Cloud · Nginx</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="showcase/lead.svg" width="420" alt="LeadFlow CRM — Sales &amp; Customer Management workflow diagram">
+<h3>LeadFlow CRM — Sales &amp; Customer Management</h3>
+<p>A CRM SaaS application featuring lead management, deals, sales pipelines, activities, tasks, calendar views, role-based dashboards, and business reporting.</p>
+<p><sub>Focus: CRM workflows · Sales pipeline · Dashboards · Access control · Responsive UI
+</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/som3aamm/enjazy-ai-automation"><img src="showcase/enjazy.webp" width="420" alt="Enjazy AI · AI Educational Reports Generator — Telegram to PDF preview"></a>
+<h3><a href="https://github.com/som3aamm/enjazy-ai-automation">Enjazy AI · AI Educational Reports Generator — Telegram to PDF</a></h3>
+<p>An automation system that collects teacher inputs and supporting text, images, or PDFs through Telegram; manages conversation state; fills document templates; and returns formatted educational reports as PDF files.</p>
+<p><sub>Tech: n8n · Telegram Bot API · Gemini API · Google Sheets · Google Docs · Apps Script · Google Drive
+</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="showcase/whatsapp.webp" width="420" alt="AI WhatsApp Customer Support &amp; Sales Automation preview">
+<h3>AI WhatsApp Customer Support &amp; Sales Automation</h3>
+<p>A business assistant that answers product and policy questions with conversation context, categorizes inquiries, records customer details, supports human handoff, and manages opt-out-aware promotional messaging with campaign summaries.</p>
+<p><sub>Tech: n8n · Gemini API · UltraMsg API · Google Sheets · JavaScript · Webhooks
+</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="showcase/subscription.svg" width="420" alt="Telegram Subscription &amp; Payment Management Platform workflow diagram">
+<h3>Telegram Subscription &amp; Payment Management Platform</h3>
+<p>A system combining subscription administration, Telegram bot and channel management, scheduled content, payment webhooks, background workers, and automated performance reports.</p>
+<p><sub>Tech: Python · FastAPI · React · TypeScript · PostgreSQL · Redis · Moyasar · Docker · Nginx
+</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="showcase/social.svg" width="420" alt="AI-Powered Social Media SaaS Platform workflow diagram">
+<h3>AI-Powered Social Media SaaS Platform</h3>
+<p>A content-management platform for AI-assisted social copy, article drafts, content ideas, publishing plans, and subscription-oriented administration. The architecture supports expansion to additional social platform integrations.</p>
+<p><sub>Focus: Generative AI · Content workflows · Scheduling · SaaS administration
+</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="showcase/orders.webp" width="420" alt="AI WhatsApp Café Assistant preview">
+<h3>AI WhatsApp Café Assistant</h3>
+<p>A conversational assistant for café customers: menu discovery, product suggestions, order collection, conversation continuity, and forwarding confirmed requests to staff.</p>
+<p><sub>Tech: n8n · WhatsApp · AI APIs · Google Sheets · HTTP Requests · Webhooks
+</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="showcase/email.webp" width="420" alt="Email Campaign Automation System preview">
+<h3>Email Campaign Automation System</h3>
+<p>A configurable email-workflow system that reads campaign data from Google Sheets, personalizes messages, attaches files, applies HTML signatures, spaces out delivery, and records send status in a log sheet.</p>
+<p><sub>Tech: n8n · Google Sheets · SMTP · HTML · Webhooks
+</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="showcase/vision.svg" width="420" alt="Computer Vision &amp; IoT — Classroom Interaction Research Prototype workflow diagram">
+<h3>Computer Vision &amp; IoT — Classroom Interaction Research Prototype</h3>
+<p>An applied deep-learning prototype exploring visual patterns of classroom interaction using a camera-connected Raspberry Pi, real-time frame processing, and Telegram alerts. <b>Research/engineering prototype only; not a medical diagnostic system.</b></p>
+<p><sub>Tech: Python · TensorFlow · Keras · OpenCV · CNNs · Raspberry Pi · Telegram Bot API</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="showcase/vertex.webp" width="420" alt="Vertex ERP preview">
+<h3>Vertex ERP</h3>
+<p>Manage finance, sales, purchasing, inventory and user permissions in one workspace.</p>
+<p><sub>ERP · Accounting · Inventory · RBAC</sub></p>
+</td>
+<td width="50%" valign="top">
+<img src="showcase/alpha.webp" width="420" alt="Alpha Options SPX preview">
+<h3>Alpha Options SPX</h3>
+<p>Track subscriptions and payments, schedule messages and manage trading reports.</p>
+<p><sub>SaaS · Subscriptions · Automation · Reporting</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="showcase/telegram.webp" width="420" alt="AI Booking &amp; Order Assistant preview">
+<h3>AI Booking &amp; Order Assistant</h3>
+<p>Explore how a conversation can become a booking or an order, with customer records and staff notifications.</p>
+<p><sub>n8n · Gemini · WhatsApp · Telegram</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/som3aamm/emg-fatigue-ai"><img src="showcase/emg.png" width="420" alt="EMG Fatigue AI preview"></a>
+<h3><a href="https://github.com/som3aamm/emg-fatigue-ai">EMG Fatigue AI</a></h3>
+<p>A research project comparing machine learning models for muscle fatigue analysis using electromyography signals.</p>
+<p><sub>Python · Machine learning · EMG · Jupyter</sub></p>
+</td>
+</tr>
+</table>
 
 ## Landing pages
 
@@ -29,64 +150,6 @@ Open a preview to explore the site in Arabic or English. Each gallery supports c
 | [![NEXA preview](showcase/movex-logistics.jpg)](https://som3aamm.github.io/movex-logistics/) | [![VITALIS preview](showcase/medcare-plus.jpg)](https://som3aamm.github.io/medcare-plus/) | [![EL SHAZLY preview](showcase/elshazly-prime.jpg)](https://som3aamm.github.io/elshazly-prime/) |
 | :---: | :---: | :---: |
 | **[NEXA](https://som3aamm.github.io/movex-logistics/)** · [Code](https://github.com/som3aamm/movex-logistics) | **[VITALIS](https://som3aamm.github.io/medcare-plus/)** · [Code](https://github.com/som3aamm/medcare-plus) | **[EL SHAZLY](https://som3aamm.github.io/elshazly-prime/)** · [Code](https://github.com/som3aamm/elshazly-prime) |
-
-## Engineering projects
-
-- **[Tarbiyah Hub](https://github.com/som3aamm/tarbiyahub-showcase)** connects classroom management, learning activities and subscriptions with role-based permissions.
-- **[RYAS.AI](https://github.com/som3aamm/ryas-platform)** lets service businesses manage staff availability, bookings and WhatsApp conversations in separate workspaces.
-
-<details>
-<summary><b>Eight more projects in automation, SaaS and computer vision</b></summary>
-
-### 03 · LeadFlow CRM — Sales & Customer Management
-
-A CRM SaaS application featuring lead management, deals, sales pipelines, activities, tasks, calendar views, role-based dashboards, and business reporting.
-
-**Focus:** CRM workflows · Sales pipeline · Dashboards · Access control · Responsive UI
-
-### 04 · AI Educational Reports Generator — Telegram to PDF
-
-An automation system that collects teacher inputs and supporting text, images, or PDFs through Telegram; manages conversation state; fills document templates; and returns formatted educational reports as PDF files.
-
-**Tech:** n8n · Telegram Bot API · Gemini API · Google Sheets · Google Docs · Apps Script · Google Drive
-
-### 05 · AI WhatsApp Customer Support & Sales Automation
-
-A business assistant that answers product and policy questions with conversation context, categorizes inquiries, records customer details, supports human handoff, and manages opt-out-aware promotional messaging with campaign summaries.
-
-**Tech:** n8n · Gemini API · UltraMsg API · Google Sheets · JavaScript · Webhooks
-
-### 06 · Telegram Subscription & Payment Management Platform
-
-A system combining subscription administration, Telegram bot and channel management, scheduled content, payment webhooks, background workers, and automated performance reports.
-
-**Tech:** Python · FastAPI · React · TypeScript · PostgreSQL · Redis · Moyasar · Docker · Nginx
-
-### 07 · AI-Powered Social Media SaaS Platform
-
-A content-management platform for AI-assisted social copy, article drafts, content ideas, publishing plans, and subscription-oriented administration. The architecture supports expansion to additional social platform integrations.
-
-**Focus:** Generative AI · Content workflows · Scheduling · SaaS administration
-
-### 08 · AI WhatsApp Café Assistant
-
-A conversational assistant for café customers: menu discovery, product suggestions, order collection, conversation continuity, and forwarding confirmed requests to staff.
-
-**Tech:** n8n · WhatsApp · AI APIs · Google Sheets · HTTP Requests · Webhooks
-
-### 09 · Email Campaign Automation System
-
-A configurable email-workflow system that reads campaign data from Google Sheets, personalizes messages, attaches files, applies HTML signatures, spaces out delivery, and records send status in a log sheet.
-
-**Tech:** n8n · Google Sheets · SMTP · HTML · Webhooks
-
-### 10 · Computer Vision & IoT — Classroom Interaction Research Prototype
-
-An applied deep-learning prototype exploring visual patterns of classroom interaction using a camera-connected Raspberry Pi, real-time frame processing, and Telegram alerts. **Research/engineering prototype only; not a medical diagnostic system.**
-
-**Tech:** Python · TensorFlow · Keras · OpenCV · CNNs · Raspberry Pi · Telegram Bot API
-
-</details>
 
 <details>
 <summary><b>Technology stack and engineering workflow</b></summary>
